@@ -66,7 +66,7 @@ if (final) writeFileSync(changelogPath, changelog.replace(/^## Unreleased$/m, `#
 let commit = '(未提交)'
 try {
   execFileSync('git', ['add', '-A'], { cwd: root })
-  execFileSync('git', ['-c', 'user.name=ZJ929-max', '-c', 'user.email=zij109@outlook.com', 'commit', '-m', `release ${next}`], { cwd: root })
+  execFileSync('git', ['-c', 'user.name=ZJ929-max', '-c', 'user.email=298210313+ZJ929-max@users.noreply.github.com', 'commit', '-m', `release ${next}`], { cwd: root })
   commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim()
 } catch {
   console.log('（自动提交失败，版本文件已改好，请手动提交后取 commit）')

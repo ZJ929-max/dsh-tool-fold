@@ -2,7 +2,7 @@
   "name": "dsh-lazy-tools",
   "version": "0.0.1-re1",
   "description": "（原型 / prototype）把低频工具折叠成「名字 + 一句话」，需要时用 tool_fold 取回。会话边界生效、用过即免折、只用 deny 过滤。",
-  "license": "MPL-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "index.js",
   "exports": {

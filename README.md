@@ -73,4 +73,4 @@ tool_fold({action:"status"})                # 折叠数 / 省下字节 / 估算 
 
 ## 许可
 
-MITNC-1.0（MIT + NO CLAUDE）。见 [LICENSE](LICENSE)。
+MPLNC-1.0（MPL-2.0 + NO CLAUDE，LicenseRef-PerryLink-MPLNC-1.0）。见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
